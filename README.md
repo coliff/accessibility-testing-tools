@@ -5,7 +5,7 @@
 - [axe Accessibility Linter](https://marketplace.visualstudio.com/items?itemName=deque-systems.vscode-axe-linter) - Integrates the axe accessibility testing tool into VS Code, providing real-time feedback on accessibility issues.
 - [HTMLHint](https://marketplace.visualstudio.com/items?itemName=mkaufman.HTMLHint) - A static code analysis tool for HTML that can help catch accessibility issues.
 
-Tip: Have these recommended extensions defined in .vscode/extensions.json for easy installation across your development environment.
+Tip: Have these recommended extensions defined in `.vscode/extensions.json` and committed to the repository for easy installation across your development environment and team.
 
 ## Browser Extensions
 
@@ -19,11 +19,11 @@ Tip: Have these recommended extensions defined in .vscode/extensions.json for ea
 - [Pa11y CI](https://github.com/pa11y/pa11y-ci) - A GitHub Action that runs Pa11y accessibility tests on all HTML files in the repository.
 - [Super Linter](https://github.com/super-linter/super-linter) - An open-source GitHub Action that helps enforce code quality and accessibility standards by running multiple linters, including HTML and CSS linters. (not specifically for accessibility, but recommended as part of an overall quality workflow)
 
-Tip: Example workflows for GitHub Actions using Pa11y CI and Super Linter are available in the .github/workflows directory of this repository.
+Tip: Example workflows for GitHub Actions using Pa11y CI and Super Linter are available in the `.github/workflows` directory of this repository.
 
 ## iOS / iPadOS DevTools+
 
-- [Web DevTools+](https://web-dev-tools-app.christianoliff.com/) - I made a Safari Web DevTools App for iOS and iPadOS and it includes many accessibility testing features.
+- [Web DevTools+](https://web-dev-tools-app.christianoliff.com/) - I made a Safari Web DevTools App for iOS and iPadOS and it includes many accessibility testing features. It's free, check it out!
 
 ## Screen Readers
 
