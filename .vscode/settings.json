@@ -1,0 +1,6 @@
+{
+  "editor.renderWhitespace": "all",
+  "editor.trimAutoWhitespace": true,
+  "files.trimTrailingWhitespace": true,
+  "json.schemaDownload.enable": true
+}

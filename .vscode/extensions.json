@@ -1,0 +1,6 @@
+{
+  "recommendations": [
+    "deque-systems.vscode-axe-linter",
+    "HTMLHint.vscode-htmlhint"
+  ]
+}

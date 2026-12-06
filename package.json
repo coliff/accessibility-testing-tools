@@ -1,0 +1,26 @@
+{
+  "name": "accessibility-testing-tools",
+  "version": "1.0.0",
+  "description": "Accessibility Testing Tools, Links, Scripts",
+  "homepage": "https:///github.com/coliff/a11y-testing-tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coliff/a11y-testing-tools.git"
+  },
+  "license": "MIT",
+  "author": "C.Oliff",
+  "publisher": "coliff",
+  "sponsor": {
+    "url": "https://github.com/sponsors/coliff"
+  },
+  "bugs": {
+    "url": "https://github.com/coliff/a11y-testing-tools/issues"
+  },
+  "scripts": {
+    "htmlhint": "npx htmlhint test/index.html",
+    "pa11y": "npx pa11y test/index.html",
+    "pa11y-ci": "npx pa11y-ci@5 \"**/*.html\"",
+    "pa11y-external":"npx pa11y https://oktech.jp",
+    "prettier": "npx prettier@latest --write \"**/*.{css,js,json,md,mjs,ts,yml}\""
+  }
+}
