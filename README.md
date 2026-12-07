@@ -25,6 +25,14 @@ Tip: Example workflows for GitHub Actions using Pa11y CI and Super Linter are av
 
 - [Web DevTools+](https://web-dev-tools-app.christianoliff.com/) - I made a Safari Web DevTools App for iOS and iPadOS and it includes many accessibility testing features. It's free, check it out!
 
+## ARIA Authoring Practices Guide (APG)
+
+- [https://www.w3.org/WAI/ARIA/apg/patterns/](How to build accessibility semantics into web patterns and widgets)
+
+## Add an ACCESSIBILITY.md to GitHub
+
+- [https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-an-accessibility-page-to-your-repository](GitHub Docs)
+
 ## Screen Readers
 
 - [VoiceOver](https://www.apple.com/accessibility/voiceover/) - A screen reader built into macOS and iOS that provides spoken descriptions of what is on the screen.
