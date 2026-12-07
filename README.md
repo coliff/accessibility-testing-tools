@@ -27,11 +27,11 @@ Tip: Example workflows for GitHub Actions using Pa11y CI and Super Linter are av
 
 ## ARIA Authoring Practices Guide (APG)
 
-- [https://www.w3.org/WAI/ARIA/apg/patterns/](How to build accessibility semantics into web patterns and widgets)
+- [How to build accessibility semantics into web patterns and widgets](https://www.w3.org/WAI/ARIA/apg/patterns/)
 
 ## Add an ACCESSIBILITY.md to GitHub
 
-- [https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-an-accessibility-page-to-your-repository](GitHub Docs)
+- [GitHub Docs](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-an-accessibility-page-to-your-repository)
 
 ## Screen Readers
 
